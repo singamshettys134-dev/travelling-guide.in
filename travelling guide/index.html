@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Travel Destination Guide</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="icon" type="image/png" sizes="32x32" href="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTLKhUtVNydplsm9y2mApshc4uygtc8ocvUcg&s">
+</head>
+<body>
+  <!-- Sticky Header -->
+  <header class="site-header" role="banner">
+    <div class="container header-inner">
+      <div class="brand">
+        <svg class="logo" width="34" height="34" viewBox="0 0 24 24" aria-hidden="true">
+          <path fill="currentColor" d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/>
+        </svg>
+        <span class="site-title">Travel Guide</span>
+      </div>
+
+      <nav class="main-nav" role="navigation" aria-label="Main navigation">
+        <ul>
+          <li><a href="#hero">Home</a></li>
+          <li><a href="#discover">Discover</a></li>
+          <li><a href="#spots">Explore</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-right">
+        <a class="phone" href="tel:1800123456">9676191305</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- Main content -->
+  <main>
+    <!-- Hero -->
+    <section id="hero" class="hero" aria-labelledby="hero-heading">
+      <div class="hero-overlay container">
+        <div class="hero-content">
+          <h1 id="hero-heading">Explore the World with Us</h1>
+          <p>Discover breathtaking destinations, unforgettable adventures, and timeless travel experiences that inspire your journey.</p>
+
+          <form class="search-form" action="#" role="search" aria-label="Search destinations">
+            <input type="search" name="q" placeholder="Where do you want to go today?" aria-label="Search" />
+            <button type="submit" aria-label="Search">🔍</button>
+          </form>
+
+          <div class="quick-cards" aria-hidden="false">
+            <a class="card" href="#spots"><span class="card-icon">🧭</span><span>Explore</span></a>
+            <a class="card" href="#spots"><span class="card-icon">🔎</span><span>Search</span></a>
+            <a class="card" href="#contact"><span class="card-icon">🏨</span><span>Book Stay</span></a>
+            <a class="card" href="#contact"><span class="card-icon">🛒</span><span>Marketplace</span></a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Discover / Culture -->
+    <section id="discover" class="discover container">
+      <div class="discover-text">
+        <h2>Discover Culture While Loading</h2>
+        <p>Witness the rich heritage of different destinations — from coastal bridges to desert arches and alpine peaks. Travel enriches perspectives.</p>
+      </div>
+      <div class="discover-media">
+        <figure class="video-thumb" aria-hidden="true">
+            <img src="https://blog.thomascook.in/wp-content/uploads/2017/11/Untitled-designfs-1.png" alt="Dancing celebration" />
+            <figcaption class="play-overlay" aria-hidden="true">▶</figcaption>
+        </figure>
+        
+      </div>
+    </section>
+
+    <!-- Mood-based categories -->
+    <section class="moods container" aria-labelledby="moods-heading">
+      <h2 id="moods-heading">Choose According to Your Mood</h2>
+      <div class="mood-grid">
+        
+        <div class="mood-card">
+          <img src="pictures/pic1.png" alt="Hill station"/>
+          <div class="mood-label">Hill Station</div>
+        </div>
+        <div class="mood-card">
+          <img src="pictures/pic2.png" alt="Waterfall"/>
+          <div class="mood-label">Falls</div>
+        </div>
+        <div class="mood-card">
+          <img src="https://images.unsplash.com/photo-1467269204594-9661b134dd2b?auto=format&fit=crop&w=800&q=60" alt="Temple"/>
+          <div class="mood-label">Temple</div>
+        </div>
+        <div class="mood-card">
+          <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQcKrJGjX2GgRDV-_6Cz4UBc3MyqbSQaHXX7A&s" alt="Cultural event"/>
+          <div class="mood-label">Cultural Events</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Spots / list of destinations (kept your content) -->
+    <section id="spots" class="spots container" aria-labelledby="spots-heading">
+      <h2 id="spots-heading">Famous Travel Spots</h2>
+
+      <div class="places-grid">
+        <!-- Golden Gate -->
+        <article class="place-card">
+          <img src="https://blog.thomascook.in/wp-content/uploads/2017/11/Untitled-designfs-1.png" alt="Golden Gate Bridge" />
+          <div class="place-body">
+            <h3>Golden Gate Bridge</h3>
+            <p class="place-desc">This breathtaking image captures the iconic Golden Gate Bridge stretching majestically over the shimmering blue waters of the San Francisco Bay.</p>
+            <p class="meta"><a href="https://en.wikipedia.org/wiki/Golden_Bridge" target="_blank" rel="noopener">Learn more</a></p>
+          </div>
+        </article>
+
+        <!-- Bixby Creek -->
+        <article class="place-card">
+          <img src="https://media2.thrillophilia.com/images/photos/000/179/367/original/1573883560_shutterstock_524365912.jpg?w=753&h=450&dpr=1.5" alt="Bixby Creek Bridge" />
+          <div class="place-body">
+            <h3>Bixby Creek Bridge</h3>
+            <p class="place-desc">A magnificent bridge arching over a coastal canyon along the rugged California coastline — a perfect blend of engineering and nature.</p>
+            <p class="meta"><a href="https://en.wikipedia.org/wiki/Bixby_Bridge" target="_blank" rel="noopener">Learn more</a></p>
+          </div>
+        </article>
+
+        <!-- Delicate Arch -->
+        <article class="place-card">
+          <img src="https://dynamic-media-cdn.tripadvisor.com/media/photo-o/1b/33/f3/4e/caption.jpg?w=1200&h=700&s=1" alt="Delicate Arch" />
+          <div class="place-body">
+            <h3>Delicate Arch</h3>
+            <p class="place-desc">The famous Delicate Arch in Arches National Park, Utah — a timeless sandstone formation that defines the American Southwest.</p>
+            <p class="meta"><a href="https://en.wikipedia.org/wiki/Delicate_Arch" target="_blank" rel="noopener">Learn more</a></p>
+          </div>
+        </article>
+
+        <!-- Switzerland -->
+        <article class="place-card">
+          <img src="https://media2.thrillophilia.com/images/photos/000/178/977/original/1573729587_shutterstock_704449474.jpg?width=975&height=600" alt="Swiss Alps" />
+          <div class="place-body">
+            <h3>Switzerland</h3>
+            <p class="place-desc">Switzerland is known for the Alps, serene lakes, precision watchmaking, chocolate, and a high quality of life — a unique blend of tradition and modernity.</p>
+            <p class="meta"><a href="https://en.wikipedia.org/wiki/Switzerland" target="_blank" rel="noopener">Learn more</a></p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Contact form -->
+    <section id="contact" class="contact container" aria-labelledby="contact-heading">
+      <h2 id="contact-heading">Contact Us</h2>
+
+      <form class="contact-form" action="#" method="post" novalidate>
+        <label for="name">Name</label>
+        <input id="name" name="name" type="text" required>
+
+        <label for="email">Email</label>
+        <input id="email" name="email" type="email" required>
+
+        <label for="message">Message</label>
+        <textarea id="message" name="message" rows="4" required></textarea>
+
+        <button type="submit">Send Message</button>
+      </form>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer" role="contentinfo">
+    <div class="container">
+      <p>© 2025 Travel Guide. Built with ❤️ using only HTML &amp; CSS. Contact: <a href="mailto:yogeshroyal63@gmail.com">yogeshroyal63@gmail.com</a></p>
+    </div>
+  </footer>
+</body>
+</html>
